@@ -1,0 +1,7 @@
+interface:
+  display_name: "Cocos 2D 原型"
+  short_description: "纯代码搭建 Cocos 2D 休闲原型：脚本分层、手感建模、手写场景挂组件"
+  default_prompt: "使用 $cocos-2d-game-prototype 从零搭一个纯代码 2D 休闲原型"
+
+policy:
+  allow_implicit_invocation: true
